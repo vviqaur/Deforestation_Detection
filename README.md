@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sentinel-2 Data Collection, EDA, and Preprocessing for Forest Change Segmentation in Kalimantan
 
 Data pipeline for the research project **"A Comparative Analysis of Semantic Segmentation Models on Sentinel-2 Imagery for Monitoring Indonesian Tropical Forest Cover"** (IS794 Deep Learning, Universitas Multimedia Nusantara).
@@ -259,3 +260,6 @@ Protocol A places patches from the same location in different splits, so its res
 ## License
 
 This project is released under the MIT License. See [LICENSE](LICENSE) for details. The license covers the code only, Sentinel-2 and Hansen data remain subject to their providers' terms.
+=======
+# Deforestation_Detection
+>>>>>>> 6a4616fe2abfa39402dd14a3dfc9ea83bdae8662
